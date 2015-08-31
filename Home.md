@@ -1,7 +1,16 @@
-Welcome to the Eight-Text wiki!
-<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage/Main.master" AutoEventWireup="true" CodeFile="Test2aspx.aspx.cs" Inherits="Test_Test2aspx" %>
+<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage/Main.master" AutoEventWireup="true" CodeFile="Test2.aspx.cs" Inherits="Test_Test2" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+    <script type="text/javascript">
+        function Run24Color(str) {
+            $('#tb24 td').css({ 'background-color': '' });
+            var list = str.split(',');
+            for (var i = 0; i < str.length; i++) {
+                var num = parseInt(list[i]);
+                $('#tb24 td').eq(num).css({ 'background-color': 'yellow' });
+            }
+        }
+    </script>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
     <table border="1" style="border-color: black;">
@@ -163,8 +172,175 @@ Welcome to the Eight-Text wiki!
             </td>
         </tr>
     </table>
+    <br /><br />
+        <asp:Label ID="Label24" runat="server" Text=""></asp:Label>
+    <br />
+    <table border="1" style="border-color: black;" id="tb24">
+        <tr>
+            <td style="border-color: black;">子月
+            </td>
+            <td style="border-color: black;">亥月
+            </td>
+            <td style="border-color: black;">戌月
+            </td>
+            <td style="border-color: black;">酉月
+            </td>
+            <td style="border-color: black;">申月
+            </td>
+            <td style="border-color: black;">未月
+            </td>
+            <td style="border-color: black;">午月
+            </td>
+            <td style="border-color: black;">巳月
+            </td>
+            <td style="border-color: black;">辰月
+            </td>
+            <td style="border-color: black;">卯月
+            </td>
+            <td style="border-color: black;">寅月
+            </td>
+            <td style="border-color: black;">丑月
+            </td>
+            <td rowspan="3" style="border-color: black;">節令
+            </td>
+        </tr>
+        <tr>
+            <td style="border-color: black;">大雪
+            </td>
+            <td style="border-color: black;">立冬
+            </td>
+            <td style="border-color: black;">寒露
+            </td>
+            <td style="border-color: black;">白露
+            </td>
+            <td style="border-color: black;">立秋
+            </td>
+            <td style="border-color: black;">小暑
+            </td>
+            <td style="border-color: black;">芒種
+            </td>
+            <td style="border-color: black;">立夏
+            </td>
+            <td style="border-color: black;">清明
+            </td>
+            <td style="border-color: black;">驚螫
+            </td>
+            <td style="border-color: black;color:red;">立春
+            </td>
+            <td style="border-color: black;">小寒
+            </td>
+        </tr>
+        <tr>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_23" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_21" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_19" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_17" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_15" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_13" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_11" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_9" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_7" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_5" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_3" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_1" runat="server" Text=""></asp:Label>
+            </td>
+        </tr>
+        <tr>
+            <td style="border-color: black;">冬至
+            </td>
+            <td style="border-color: black;">小雪
+            </td>
+            <td style="border-color: black;">霜降
+            </td>
+            <td style="border-color: black;">秋分
+            </td>
+            <td style="border-color: black;">處暑
+            </td>
+            <td style="border-color: black;">大暑
+            </td>
+            <td style="border-color: black;">夏至
+            </td>
+            <td style="border-color: black;">小滿
+            </td>
+            <td style="border-color: black;">穀雨
+            </td>
+            <td style="border-color: black;">春分
+            </td>
+            <td style="border-color: black;">雨水
+            </td>
+            <td style="border-color: black;">大寒
+            </td>
+            <td rowspan="2" style="border-color: black;">中氣
+            </td>
+        </tr>
+        <tr>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_24" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_22" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_20" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_18" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_16" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_14" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_12" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_10" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_8" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_6" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_4" runat="server" Text=""></asp:Label>
+            </td>
+            <td style="border-color: black;">
+                <asp:Label ID="Label24_2" runat="server" Text=""></asp:Label>
+            </td>
+        </tr>
+    </table>
+        <asp:HiddenField ID="hf24" runat="server" />
     </asp:Panel>
 </asp:Content>
+
+
+
 
 
 using System;
@@ -174,8 +350,186 @@ using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 
-public partial class Test_Test2aspx : System.Web.UI.Page
+public partial class Test_Test2 : System.Web.UI.Page
 {
+    #region Property / Member Variable
+
+    // 位元陣列 gLanarHoliDay 存放每年的二十四節氣對應的陽曆日期
+    // 每年的二十四節氣對應的陽曆日期幾乎固定，平均分佈於十二個月中
+    // 1月 2月 3月 4月 5月 6月
+    // 小寒 大寒 立春 雨水 驚蟄 春分 清明 谷雨 立夏 小滿 芒種 夏至
+    // 7月 8月 9月 10月 11月 12月
+    // 小暑 大暑 立秋 處暑 白露 秋分 寒露 霜降 立冬 小雪 大雪 冬至
+    //*********************************************************************************
+    // 節氣無任何確定規律,所以只好建立表格對應
+    //**********************************************************************************}
+    // 數據格式說明:
+    // 如 1901 年的節氣為
+    // 1月 2月 3月 4月 5月 6月 7月 8月 9月 10月 11月 12月
+    // 6, 21, 4, 19, 6, 21, 5, 21, 6,22, 6,22, 8, 23, 8, 24, 8, 24, 8, 24, 8, 23, 8, 22
+    // 9, 6, 11,4, 9, 6, 10,6, 9,7, 9,7, 7, 8, 7, 9, 7, 9, 7, 9, 7, 8, 7, 15
+    // 上面第一行數據為每月節氣對應日期,15減去每月第一個節氣,每月第二個節氣減去15得第二行
+    // 這樣每月兩個節氣對應數據都小於16,每月用一個陣列元素存放
+    // 高位元(high-bit)存放第一個節氣數據,低位元(low-bit)存放第二個節氣的數據,可得下表
+    byte[] gLunarHoliDay ={
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1901
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x87, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1902
+              0x96, 0xA5, 0x87, 0x96, 0x87, 0x87, 0x79, 0x69, 0x69, 0x69, 0x78, 0x78, //1903
+              0x86, 0xA5, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x78, 0x87, //1904
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1905
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1906
+              0x96, 0xA5, 0x87, 0x96, 0x87, 0x87, 0x79, 0x69, 0x69, 0x69, 0x78, 0x78, //1907
+              0x86, 0xA5, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1908
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1909
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1910
+              0x96, 0xA5, 0x87, 0x96, 0x87, 0x87, 0x79, 0x69, 0x69, 0x69, 0x78, 0x78, //1911
+              0x86, 0xA5, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1912
+              0x95, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1913
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1914
+              0x96, 0xA5, 0x97, 0x96, 0x97, 0x87, 0x79, 0x79, 0x69, 0x69, 0x78, 0x78, //1915
+              0x96, 0xA5, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1916
+              0x95, 0xB4, 0x96, 0xA6, 0x96, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x87, //1917
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x77, //1918
+              0x96, 0xA5, 0x97, 0x96, 0x97, 0x87, 0x79, 0x79, 0x69, 0x69, 0x78, 0x78, //1919
+              0x96, 0xA5, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1920
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x87, //1921
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x77, //1922
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x87, 0x79, 0x79, 0x69, 0x69, 0x78, 0x78, //1923
+              0x96, 0xA5, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1924
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x87, //1925
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1926
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x87, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1927
+              0x96, 0xA5, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1928
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1929
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1930
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x87, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1931
+              0x96, 0xA5, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1932
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1933
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1934
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1935
+              0x96, 0xA5, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1936
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1937
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1938
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1939
+              0x96, 0xA5, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1940
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1941
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1942
+              0x96, 0xA4, 0x96, 0x96, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1943
+              0x96, 0xA5, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1944
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1945
+              0x95, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x77, //1946
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1947
+              0x96, 0xA5, 0xA6, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //1948
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x79, 0x78, 0x79, 0x77, 0x87, //1949
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x77, //1950
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x79, 0x79, 0x79, 0x69, 0x78, 0x78, //1951
+              0x96, 0xA5, 0xA6, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //1952
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1953
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x78, 0x79, 0x78, 0x68, 0x78, 0x87, //1954
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1955
+              0x96, 0xA5, 0xA5, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //1956
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1957
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1958
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1959
+              0x96, 0xA4, 0xA5, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1960
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1961
+              0x96, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1962
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1963
+              0x96, 0xA4, 0xA5, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1964
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1965
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1966
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1967
+              0x96, 0xA4, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1968
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1969
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1970
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x79, 0x69, 0x78, 0x77, //1971
+              0x96, 0xA4, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1972
+              0xA5, 0xB5, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1973
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1974
+              0x96, 0xB4, 0x96, 0xA6, 0x97, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x77, //1975
+              0x96, 0xA4, 0xA5, 0xB5, 0xA6, 0xA6, 0x88, 0x89, 0x88, 0x78, 0x87, 0x87, //1976
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //1977
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x78, 0x87, //1978
+              0x96, 0xB4, 0x96, 0xA6, 0x96, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x77, //1979
+              0x96, 0xA4, 0xA5, 0xB5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1980
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x77, 0x87, //1981
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1982
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x78, 0x79, 0x78, 0x69, 0x78, 0x77, //1983
+              0x96, 0xB4, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x87, //1984
+              0xA5, 0xB4, 0xA6, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //1985
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1986
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x79, 0x78, 0x69, 0x78, 0x87, //1987
+              0x96, 0xB4, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //1988
+              0xA5, 0xB4, 0xA5, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1989
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //1990
+              0x95, 0xB4, 0x96, 0xA5, 0x86, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1991
+              0x96, 0xB4, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //1992
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1993
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1994
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x76, 0x78, 0x69, 0x78, 0x87, //1995
+              0x96, 0xB4, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //1996
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //1997
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //1998
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //1999
+              0x96, 0xB4, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //2000
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2001
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //2002
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //2003
+              0x96, 0xB4, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //2004
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2005
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2006
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x69, 0x78, 0x87, //2007
+              0x96, 0xB4, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x87, 0x78, 0x87, 0x86, //2008
+              0xA5, 0xB3, 0xA5, 0xB5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2009
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2010
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x78, 0x87, //2011
+              0x96, 0xB4, 0xA5, 0xB5, 0xA5, 0xA6, 0x87, 0x88, 0x87, 0x78, 0x87, 0x86, //2012
+              0xA5, 0xB3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x87, //2013
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2014
+              0x95, 0xB4, 0x96, 0xA5, 0x96, 0x97, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //2015
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x87, 0x88, 0x87, 0x78, 0x87, 0x86, //2016
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x87, //2017
+              0xA5, 0xB4, 0xA6, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2018
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //2019
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x78, 0x87, 0x86, //2020
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //2021
+              0xA5, 0xB4, 0xA5, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2022
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x79, 0x77, 0x87, //2023
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x78, 0x87, 0x96, //2024
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //2025
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2026
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //2027
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x78, 0x87, 0x96, //2028
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //2029
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2030
+              0xA5, 0xB4, 0x96, 0xA5, 0x96, 0x96, 0x88, 0x78, 0x78, 0x78, 0x87, 0x87, //2031
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x78, 0x87, 0x96, //2032
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x86, //2033
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x78, 0x88, 0x78, 0x87, 0x87, //2034
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2035
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x78, 0x87, 0x96, //2036
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x86, //2037
+              0xA5, 0xB3, 0xA5, 0xA5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2038
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2039
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x78, 0x87, 0x96, //2040
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA5, 0xA6, 0x87, 0x88, 0x87, 0x78, 0x87, 0x86, //2041
+              0xA5, 0xB3, 0xA5, 0xB5, 0xA6, 0xA6, 0x88, 0x88, 0x88, 0x78, 0x87, 0x87, //2042
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2043
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x88, 0x87, 0x96, //2044
+              0xA5, 0xC3, 0xA5, 0xB4, 0xA5, 0xA6, 0x87, 0x88, 0x87, 0x78, 0x87, 0x86, //2045
+              0xA5, 0xB3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x88, 0x78, 0x87, 0x87, //2046
+              0xA5, 0xB4, 0x96, 0xA5, 0xA6, 0x96, 0x88, 0x88, 0x78, 0x78, 0x87, 0x87, //2047
+              0x95, 0xB4, 0xA5, 0xB4, 0xA5, 0xA5, 0x97, 0x87, 0x87, 0x88, 0x86, 0x96, //2048
+              0xA4, 0xC3, 0xA5, 0xA5, 0xA5, 0xA6, 0x97, 0x87, 0x87, 0x78, 0x87, 0x86, //2049
+              0xA5, 0xC3, 0xA5, 0xB5, 0xA6, 0xA6, 0x87, 0x88, 0x78, 0x78, 0x87, 0x87}; //2050
+
+    private const ushort START_YEAR = 1901;
+
+    private const ushort END_YEAR = 2050;
+
+
+    #endregion
+
     #region Event Handle
 
     /// <summary>
@@ -202,6 +556,9 @@ public partial class Test_Test2aspx : System.Web.UI.Page
 
     protected void btnRun_Click(object sender, EventArgs e)
     {
+        Label24.Text = ddlYear.SelectedValue + "年的24節氣";
+        Get24Days(this.Page.Controls);
+
         #region Get Eight Text
 
         string tStr = string.Empty;
@@ -215,7 +572,7 @@ public partial class Test_Test2aspx : System.Web.UI.Page
         LabelE4.Text = GetMonthD(iS.ToString(), ddlMonth.SelectedValue, ddlDay.SelectedValue, ddlHour.SelectedValue, ddlMinute.SelectedValue);
         LabelE3.Text = GetMonthT(LabelE1.Text, LabelE4.Text);
 
-        if (LabelE4.Text == "丑")
+        if (LabelE4.Text == "丑" || (ddlMonth.SelectedValue == "1" && LabelE4.Text == "子"))
         {
             int iS2 = iS - 1;
             tStr = iS2.ToString().Substring(iS2.ToString().Length - 1, 1);
@@ -243,12 +600,12 @@ public partial class Test_Test2aspx : System.Web.UI.Page
 
         if (ddlSex.SelectedValue == "1")
         {
-            if (CheckOddNumber(iMonthT))
+            if (!CheckOddNumber(iYearT))
                 isBack = true;
         }
         else
         {
-            if (!CheckOddNumber(iMonthT))
+            if (CheckOddNumber(iYearT))
                 isBack = true;
         }
 
@@ -517,56 +874,78 @@ public partial class Test_Test2aspx : System.Web.UI.Page
     private string GetMonthD(string year, string month, string day, string hour, string minute)
     {
         string result = string.Empty;
+        string hmStr = " 00:00";
+        //1 月份
+        int iYear = int.Parse(year);
+        string dayStr = string.Empty, day2Str = string.Empty, dayStr2 = string.Empty, day2Str2 = string.Empty, color24Str = string.Empty;
+        Get24TB(iYear - 1, 12, ref dayStr, ref day2Str);
+        Get24TB(iYear + 1, 1, ref dayStr2, ref day2Str2);
+
         DateTime cDate = Convert.ToDateTime(year + "/" + month + "/" + day + " " + hour + ":" + minute);
 
-        if (Convert.ToDateTime(year + "/2/4 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/3/6 00:00"))
+        if (Convert.ToDateTime(year + "/" + Label24_3.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_5.Text + hmStr))
         {
             result = "寅";
+            color24Str = "'10,23,35,47,60'";
         }
-        else if (Convert.ToDateTime(year + "/3/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/4/5 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_5.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_7.Text + hmStr))
         {
             result = "卯";
+            color24Str = "'9,22,34,46,59'";
         }
-        else if (Convert.ToDateTime(year + "/4/5 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/5/6 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_7.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_9.Text + hmStr))
         {
             result = "辰";
+            color24Str = "'8,21,33,45,58'";
         }
-        else if (Convert.ToDateTime(year + "/5/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/6/6 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_9.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_11.Text + hmStr))
         {
             result = "巳";
+            color24Str = "'7,20,32,44,57'";
         }
-        else if (Convert.ToDateTime(year + "/6/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/7/7 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_11.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_13.Text + hmStr))
         {
             result = "午";
+            color24Str = "'6,19,31,43,56'";
         }
-        else if (Convert.ToDateTime(year + "/7/7 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/8/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_13.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_15.Text + hmStr))
         {
             result = "未";
+            color24Str = "'5,18,30,42,55'";
         }
-        else if (Convert.ToDateTime(year + "/8/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/9/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_15.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_17.Text + hmStr))
         {
             result = "申";
+            color24Str = "'4,17,29,41,54'";
         }
-        else if (Convert.ToDateTime(year + "/9/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/10/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_17.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_19.Text + hmStr))
         {
             result = "酉";
+            color24Str = "'3,16,28,40,53'";
         }
-        else if (Convert.ToDateTime(year + "/10/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/11/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_19.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_21.Text + hmStr))
         {
             result = "戌";
+            color24Str = "'2,15,27,39,52'";
         }
-        else if (Convert.ToDateTime(year + "/11/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/12/7 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_21.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_23.Text + hmStr))
         {
             result = "亥";
+            color24Str = "'1,14,26,38,51'";
         }
-        else if (Convert.ToDateTime(year + "/12/7 00:00").AddYears(-1) <= cDate && cDate < Convert.ToDateTime(year + "/1/6 00:00"))
+        else if (Convert.ToDateTime((iYear - 1).ToString() + "/" + dayStr + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_1.Text + hmStr) ||
+            Convert.ToDateTime(year + "/" + Label24_23.Text + hmStr) <= cDate && cDate < Convert.ToDateTime((iYear + 1).ToString() + "/" + dayStr2 + hmStr))
         {
             result = "子";
+            color24Str = "'0,13,25,37,50'";
         }
-        else if (Convert.ToDateTime(year + "/1/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/2/4 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_1.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_3.Text + hmStr))
         {
             result = "丑";
+            color24Str = "'11,24,36,48,61'";
         }
+
+        ScriptManager.RegisterStartupScript(this.Page, this.Page.GetType(), "Run24Color", string.Format("Run24Color({0});", color24Str), true);
 
         return result;
     }
@@ -648,7 +1027,8 @@ public partial class Test_Test2aspx : System.Web.UI.Page
         {
             result = "亥";
         }
-        else if (Convert.ToDateTime(ymdStr + "23:00") <= cDate.AddDays(1) && cDate < Convert.ToDateTime(ymdStr + "01:00"))
+        else if ((Convert.ToDateTime(ymdStr + "23:00") <= cDate.AddDays(1) && cDate < Convert.ToDateTime(ymdStr + "01:00")) ||
+            (Convert.ToDateTime(ymdStr + "00:00") <= cDate && cDate < Convert.ToDateTime(ymdStr + "00:00").AddYears(1)))
         {
             result = "子";
         }
@@ -971,57 +1351,67 @@ public partial class Test_Test2aspx : System.Web.UI.Page
 
     private void GetN(string year, string month, string day, bool IsBack)
     {
+        string hmStr = " 00:00";
+        //1 月份
+        int iYear = int.Parse(year);
+        string dayStr = string.Empty, day2Str = string.Empty, dayStr2 = string.Empty, day2Str2 = string.Empty;
+        Get24TB(iYear - 1, 12, ref dayStr, ref day2Str);
+        Get24TB(iYear + 1, 1, ref dayStr2, ref day2Str2);
+
         DateTime dt1 = new DateTime(), dt2 = new DateTime();
         DateTime cDate = Convert.ToDateTime(year + "/" + month + "/" + day);
 
-        if (Convert.ToDateTime(year + "/2/4 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/3/6 00:00"))
+        if (Convert.ToDateTime(year + "/" + Label24_3.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_5.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/2/4 00:00"), Convert.ToDateTime(year + "/3/6 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_3.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_5.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/3/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/4/5 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_5.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_7.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/3/6 00:00"), Convert.ToDateTime(year + "/4/5 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_5.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_7.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/4/5 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/5/6 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_7.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_9.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "4/5 00:00"), Convert.ToDateTime(year + "/5/6 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_7.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_9.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/5/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/6/6 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_9.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_11.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/5/6 00:00"), Convert.ToDateTime(year + "/6/6 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_9.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_11.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/6/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/7/7 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_11.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_13.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/6/6 00:00"), Convert.ToDateTime(year + "/7/7 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_11.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_13.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/7/7 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/8/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_13.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_15.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/7/7 00:00"), Convert.ToDateTime(year + "/7/7 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_13.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_15.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/8/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/9/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_15.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_17.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/8/8 00:00"), Convert.ToDateTime(year + "/9/8 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_15.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_17.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/9/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/10/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_17.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_19.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/9/8 00:00"), Convert.ToDateTime(year + "/10/8 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_17.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_19.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/10/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/11/8 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_19.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_21.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/10/8 00:00"), Convert.ToDateTime(year + "/11/8 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_19.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_21.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/11/8 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/12/7 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_21.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_23.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/11/8 00:00"), Convert.ToDateTime(year + "/12/7 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_21.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_23.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/12/7 00:00").AddYears(-1) <= cDate && cDate < Convert.ToDateTime(year + "/1/6 00:00"))
+        else if (Convert.ToDateTime((iYear - 1).ToString() + "/" + dayStr + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_1.Text + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/12/7 00:00").AddYears(-1), Convert.ToDateTime(year + "/1/6 00:00"), cDate, IsBack, ref dt1, ref dt2);
-            
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_23.Text + hmStr).AddYears(-1), Convert.ToDateTime(year + "/" + Label24_1.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
-        else if (Convert.ToDateTime(year + "/1/6 00:00") <= cDate && cDate < Convert.ToDateTime(year + "/2/4 00:00"))
+        else if (Convert.ToDateTime(year + "/" + Label24_23.Text + hmStr) <= cDate && cDate < Convert.ToDateTime((iYear + 1).ToString() + "/" + dayStr2 + hmStr))
         {
-            GetDT12(Convert.ToDateTime(year + "/1/6 00:00"), Convert.ToDateTime(year + "/2/4 00:00"), cDate, IsBack, ref dt1, ref dt2);
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_23.Text + hmStr), Convert.ToDateTime((iYear + 1).ToString() + "/" + dayStr2 + hmStr), cDate, IsBack, ref dt1, ref dt2);
+        }
+        else if (Convert.ToDateTime(year + "/" + Label24_1.Text + hmStr) <= cDate && cDate < Convert.ToDateTime(year + "/" + Label24_3.Text + hmStr))
+        {
+            GetDT12(Convert.ToDateTime(year + "/" + Label24_1.Text + hmStr), Convert.ToDateTime(year + "/" + Label24_3.Text + hmStr), cDate, IsBack, ref dt1, ref dt2);
         }
 
         TimeSpan ts = dt2 - dt1;
@@ -1072,6 +1462,72 @@ public partial class Test_Test2aspx : System.Web.UI.Page
             lbl.Text = lblCount.ToString() + "歲";
             lblCount = lblCount + 10;
         }
+    }
+
+    #endregion
+
+    #region Get 24 Days
+
+    private void Get24Days(ControlCollection ctls)
+    {
+        List<Label> lblList = new List<Label>();
+
+        foreach (Control c in ctls)
+        {
+            if (c is Label)
+            {
+                var item = c as Label;
+                if (item.ID.Contains("Label24_"))
+                {
+                    lblList.Add(item);
+                }
+            }
+
+            if (c.HasControls())
+            {
+                Get24Days(c.Controls);
+            }
+        }
+
+        lblList = lblList.OrderBy(p => int.Parse(p.ID.Substring(8, (p.ID.Length - 8)))).ToList();
+
+        int iYear = Convert.ToInt32(ddlYear.SelectedValue);
+        int iMonth, iDay, iDay2;
+        byte Flag;
+
+        for (int i = 1; i <= 12; i++)
+        {
+            int lblCount = 0;
+            iMonth = i;
+            Flag = gLunarHoliDay[(iYear - START_YEAR) * 12 + iMonth - 1];
+
+            foreach (var lbl in lblList)
+            {
+                lblCount++;
+                if (lblCount == (((i - 1) * 2) + 1))
+                {
+                    iDay = 15 - ((Flag >> 4) & 0x0f);
+                    lbl.Text = iMonth.ToString() + "/" + iDay;
+                }
+                else if (lblCount == (((i - 1) * 2) + 2))
+                {
+                    iDay2 = (Flag & 0x0f) + 15;
+                    lbl.Text = iMonth.ToString() + "/" + iDay2;
+                }
+            }
+        }
+    }
+
+    private void Get24TB(int iYear, int iMonth, ref string day, ref string day2)
+    {
+        int iDay, iDay2;
+        byte Flag = gLunarHoliDay[(iYear - START_YEAR) * 12 + iMonth - 1];
+
+        iDay = 15 - ((Flag >> 4) & 0x0f);
+        day = iMonth.ToString() + "/" + iDay;
+
+        iDay2 = (Flag & 0x0f) + 15;
+        day2 = iMonth.ToString() + "/" + iDay2;
     }
 
     #endregion
